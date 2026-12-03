@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Colonial House | Set virtuale</title><style>
-*{box-sizing:border-box}body{user-select:none;margin:0;background:#111;color:#eee;font:14px system-ui;overflow:hidden}canvas{display:block;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}#panel{position:fixed;top:15px;left:15px;width:295px;max-height:calc(100vh - 30px);overflow:auto;padding:17px;background:#171c22e8;border:1px solid #ffffff27;border-radius:12px;box-shadow:0 10px 40px #0005}h1{font-size:19px;margin:0 0 3px}small{color:#aeb8c4}hr{border:0;border-top:1px solid #ffffff22;margin:12px 0}button,select{background:#303943;color:#fff;border:1px solid #ffffff22;padding:8px 10px;border-radius:6px;cursor:pointer;font:inherit}button:hover{background:#536b7d}button.primary{background:#51768b;width:100%}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}label{display:flex;align-items:center;justify-content:space-between;margin:9px 0}input[type=range]{width:120px}#hint{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#111b;padding:9px 15px;border-radius:8px;white-space:nowrap}#cross{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff9;pointer-events:none}#error{position:fixed;inset:30% 20%;background:#252b31;padding:25px;border-radius:12px;display:none}body.clean #panel,body.clean #hint,body.clean #cross{display:none}#status{font-size:12px;color:#a8c4d6;margin-top:8px}#loading{position:fixed;inset:0;display:grid;place-items:center;background:#18222c;z-index:10;font-size:20px}</style><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script></head><body><div id="loading">Caricamento del set 3D…</div><div id="panel"><h1>Colonial House</h1><small>SET CINEMATOGRAFICO · VERSIONE 7.20 · STUDIO</small><hr><button class="primary" id="lock">Entra nel set · mouse</button><hr><small>POSIZIONI TELECAMERA</small><div class="grid" id="places"></div><hr><label>Focale <select id="lens"><option selected>14</option><option>16</option><option>24</option><option>35</option><option>50</option><option>85</option></select> mm</label><label>Altezza occhi <input id="height" type="range" min="0.5" max="2.4" step="0.05" value="1.65"><span id="hv">1.65</span></label><label>Ora <select id="light"><option value="day">Giorno</option><option value="evening">Tramonto</option><option value="night">Notte</option></select></label><label>Volo libero <input type="checkbox" id="fly"></label><div class="grid"><button id="clean">Vista pulita (H)</button><button id="full">Schermo intero</button><button id="door">Porta cantina (F)</button></div><div id="status"></div></div><div id="cross">+</div><div id="hint">WASD · clic sulle porte · trascina per guardare · Q/E volo · H vista pulita · ESC libera mouse</div><div id="error"></div><script type="module">
+*{box-sizing:border-box}body{user-select:none;margin:0;background:#111;color:#eee;font:14px system-ui;overflow:hidden}canvas{display:block;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}#panel{position:fixed;top:15px;left:15px;width:295px;max-height:calc(100vh - 30px);overflow:auto;padding:17px;background:#171c22e8;border:1px solid #ffffff27;border-radius:12px;box-shadow:0 10px 40px #0005}h1{font-size:19px;margin:0 0 3px}small{color:#aeb8c4}hr{border:0;border-top:1px solid #ffffff22;margin:12px 0}button,select{background:#303943;color:#fff;border:1px solid #ffffff22;padding:8px 10px;border-radius:6px;cursor:pointer;font:inherit}button:hover{background:#536b7d}button.primary{background:#51768b;width:100%}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}label{display:flex;align-items:center;justify-content:space-between;margin:9px 0}input[type=range]{width:120px}#hint{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#111b;padding:9px 15px;border-radius:8px;white-space:nowrap}#cross{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff9;pointer-events:none}#error{position:fixed;inset:30% 20%;background:#252b31;padding:25px;border-radius:12px;display:none}body.clean #panel,body.clean #hint,body.clean #cross{display:none}#status{font-size:12px;color:#a8c4d6;margin-top:8px}#loading{position:fixed;inset:0;display:grid;place-items:center;background:#18222c;z-index:10;font-size:20px}</style><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script></head><body><div id="loading">Caricamento del set 3D…</div><div id="panel"><h1>Colonial House</h1><small>SET CINEMATOGRAFICO · VERSIONE 7.21 · MATRIMONIALE</small><hr><button class="primary" id="lock">Entra nel set · mouse</button><hr><small>POSIZIONI TELECAMERA</small><div class="grid" id="places"></div><hr><label>Focale <select id="lens"><option selected>14</option><option>16</option><option>24</option><option>35</option><option>50</option><option>85</option></select> mm</label><label>Altezza occhi <input id="height" type="range" min="0.5" max="2.4" step="0.05" value="1.65"><span id="hv">1.65</span></label><label>Ora <select id="light"><option value="day">Giorno</option><option value="evening">Tramonto</option><option value="night">Notte</option></select></label><label>Volo libero <input type="checkbox" id="fly"></label><div class="grid"><button id="clean">Vista pulita (H)</button><button id="full">Schermo intero</button><button id="door">Porta cantina (F)</button></div><div id="status"></div></div><div id="cross">+</div><div id="hint">WASD · clic sulle porte · trascina per guardare · Q/E volo · H vista pulita · ESC libera mouse</div><div id="error"></div><script type="module">
 import * as T from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 const $=id=>document.getElementById(id);const scene=new T.Scene();scene.background=new T.Color(0xb9cddd);scene.fog=new T.Fog(0xb9cddd,35,110);const cam=new T.PerspectiveCamera(54,4/3,.035,180);cam.rotation.order='YXZ';const renderer=new T.WebGLRenderer({antialias:true});renderer.setSize(Math.min(innerWidth,innerHeight*4/3),Math.min(innerHeight,innerWidth*3/4));renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;document.body.prepend(renderer.domElement);
 const hemi=new T.HemisphereLight(0xe4f0ff,0x89765a,2.1);scene.add(hemi);const sun=new T.DirectionalLight(0xffefd7,3.2);sun.position.set(-12,19,15);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-23,right:23,top:23,bottom:-23,near:1,far:65});sun.shadow.bias=-.0003;sun.target.position.set(6,0,-4);scene.add(sun,sun.target);
@@ -235,8 +235,57 @@ for(const side of [-1,1])for(const yy of [.47,1.52]){const ww=.67,hh=yy<1?.65:.7
 partition(4.65,-4.5,-.25,-2.05);partition(4.65,-8.75,-4.5,-5.65);
 partition(8.30,-4.5,-.25,-2.05);partition(8.30,-8.75,-4.5,-5.65);
 wall(.25,4.65,-4.57,-4.43);wall(8.30,11.75,-4.57,-4.43);
-// Master front left
-bed(2.45,up,-1.55,1.72,Math.PI,0x8b9b9d);cabinet(1.05,up,-.62,.65,.54,.45,Math.PI);cabinet(3.85,up,-.62,.65,.54,.45,Math.PI);cabinet(.68,up,-3.65,1.4,1.95,.61,Math.PI/2);rug(2.55,up,-3.1,2.3,1.5,0x9c8d78);
+// Master bedroom, approved photographic reference.
+box(2.45,up+.003,-2.35,4.36,.006,4.17,livingOak);
+box(2.45,up+.014,-2.45,3.55,.022,2.95,new T.MeshStandardMaterial({map:dt,roughness:1}));
+const masterBed=group(2.45,up,-1.55,Math.PI),linen=livingTexture('cloth','#e4dac8'),masterThrow=livingTexture('cloth','#8b8873');
+b(masterBed,0,.24,0,1.78,.30,2.08,livingOak);
+for(const x of [-.80,.80])for(const z of [-.94,.94])b(masterBed,x,.085,z,.095,.17,.095,livingOak);
+b(masterBed,0,.49,0,1.72,.25,2.02,linen);
+b(masterBed,0,.83,-1.03,1.82,.95,.10,livingOak);
+for(const x of [-.84,.84])b(masterBed,x,.84,-1.0,.085,.99,.14,livingOak);
+for(const y of [.42,1.25])b(masterBed,0,y,-.97,1.72,.075,.07,livingOak);
+for(const x of [-.43,.43]){b(masterBed,x,.94,-.965,.74,.43,.045,livingOak);const p=b(masterBed,x,.72,-.63,.76,.19,.48,linen);p.rotation.x=-.19;const q=b(masterBed,x,.78,-.40,.43,.31,.16,masterThrow);q.rotation.x=-.22;}
+b(masterBed,0,.80,-.27,.39,.31,.15,diningFabric);
+b(masterBed,0,.65,.25,1.78,.085,1.48,linen);
+b(masterBed,0,.45,1.00,1.78,.40,.045,linen);
+for(const x of [-.895,.895])b(masterBed,x,.45,.25,.035,.40,1.48,linen);
+b(masterBed,0,.706,.61,1.80,.04,.55,masterThrow);
+for(const x of [-.912,.912])b(masterBed,x,.48,.61,.025,.44,.55,masterThrow);
+for(let i=0;i<24;i++)b(masterBed,-.86+i*.075,.70,.90,.014,.025,.055,masterThrow);
+// Nightstands with open lower shelf, drawers, books and warm lamps.
+for(const x of [1.12,3.78]){
+ const n=group(x,up,-.65,Math.PI);
+ b(n,0,.62,0,.56,.07,.45,livingOak);b(n,0,.49,0,.51,.19,.41,livingOak);b(n,0,.49,.22,.46,.15,.025,livingOak);
+ b(n,0,.49,.25,.065,.035,.035,0x806344);b(n,0,.15,0,.50,.045,.39,livingOak);
+ for(const a of [-1,1])for(const d of [-1,1])b(n,a*.23,.31,d*.18,.055,.62,.055,livingOak);
+ for(let i=0;i<3;i++)b(n,0,.19+i*.034,0,.27,.03,.20,[0x817361,0xc0ad8e,0x746e5f][i]);
+ const lx=x+(x<2?-.12:.12);cyl(lx,up+.69,-.65,.105,.055,0x806344);
+ sphere(lx,up+.83,-.65,.075,0x92744e,.8,1.7,.8);cyl(lx,up+.98,-.65,.025,.14,0x806344);
+ const sh=new T.Mesh(new T.CylinderGeometry(.10,.18,.24,28,1,true),shade.material);sh.position.set(lx,up+1.12,-.65);scene.add(sh);
+ const l=new T.PointLight(0xffc080,2.4,2.5,2);l.position.copy(sh.position);scene.add(l);
+ const vx=x+(x<2?.13:-.13);cyl(vx,up+.76,-.60,.055,.16,0xc1b39b);
+ for(let i=0;i<7;i++){let aa=i*2.399;sphere(vx+Math.cos(aa)*.065,up+.91+(i%3)*.035,-.60+Math.sin(aa)*.065,.048,x<2?0xe8dec9:0x566744,.8,1,.8);}
+}
+// Wardrobe on solid rear partition, not in front of side window.
+const mw=group(1.47,up,-4.05,0);
+b(mw,0,1.04,0,1.82,1.99,.60,livingOak);b(mw,0,2.06,0,1.95,.10,.69,livingOak);b(mw,0,.08,0,1.91,.13,.67,livingOak);
+for(let i=0;i<3;i++){let x=(i-1)*.59;b(mw,x,1.07,.315,.57,1.82,.035,livingOak);for(const d of [-1,1]){b(mw,x+d*.245,1.07,.343,.055,1.78,.025,livingOak);b(mw,x,1.07+d*.855,.343,.49,.055,.025,livingOak);}b(mw,x+.19,1.03,.37,.045,.045,.045,0x43382e);}
+b(mw,-.48,2.20,0,.49,.20,.35,diningRunner);
+const mp=new T.Mesh(new T.CylinderGeometry(.10,.08,.14,24),diningRunner);mp.position.set(1.99,up+2.18,-4.05);scene.add(mp);
+for(let i=0;i<10;i++)sphere(1.99+Math.sin(i*.8)*.10,up+2.29-i*.044,-3.84,.06,0x526443,.65,1,.48);
+const ma=group(.285,up+1.68,-2.35,Math.PI/2);b(ma,0,0,0,.74,.62,.035,livingOak);b(ma,0,0,.025,.67,.55,.014,0xd4c4a8);b(ma,0,0,.036,.57,.45,.01,new T.MeshStandardMaterial({map:at,roughness:.9}));
+// Window treatments are generated from the real glazing bounds after GLB load.
+function masterWindowDress(f){
+ if(f.axis!=='z'||Math.abs(f.plane)>.35||f.bottom<up||f.lo<.25||f.hi>4.65)return;
+ const key=[Math.round(f.lo*100),Math.round(f.hi*100)].join(':');if(masterWindowKeys.has(key))return;masterWindowKeys.add(key);
+ const w=f.hi-f.lo,c=(f.lo+f.hi)/2,top=5.56;
+ box(c,top,-.29,w+.04,.25,.045,diningRunner);
+ for(let i=0;i<4;i++)box(c,top-.10+i*.045,-.32,w+.04,.018,.035,diningRunner);
+ box(c,top+.20,-.35,w+.34,.034,.034,0x44362c);
+ for(const d of [-1,1]){const geo=new T.PlaneGeometry(.24,2.22,18,24);const p=geo.attributes.position;for(let i=0;i<p.count;i++)p.setZ(i,.035*Math.cos(p.getX(i)*95));geo.computeVertexNormals();const m=new T.Mesh(geo,linen.clone());m.material.side=T.DoubleSide;m.position.set(c+d*(w/2+.065),up+1.15,-.39);scene.add(m);}
+}
+const masterWindowKeys=new Set();
 // Second bedroom front right
 bed(9.25,up,-1.55,1.35,Math.PI,0xb0a18a);cabinet(10.45,up,-.65,.55,.52,.45,Math.PI);table(10.95,up,-3.1,1.1,.55,.74,Math.PI/2);chair(10.3,up,-3.1,Math.PI/2);rug(9.4,up,-3.1,1.9,1.2,0x9e8d80);
 // Study: approved reference, all furnishings confined to rear-left room.
@@ -318,6 +367,8 @@ upperTrim(8.39,-8.72,8.39,-6.14);upperTrim(8.39,-6.14,8.39,-5.16,false);upperTri
 // Study room trim follows walls and stops at the actual door opening.
 upperTrim(.265,-8.73,4.57,-8.73);upperTrim(.265,-4.58,.265,-8.73);upperTrim(.265,-4.58,4.57,-4.58);
 upperTrim(4.57,-8.73,4.57,-6.14);upperTrim(4.57,-6.14,4.57,-5.16,false);upperTrim(4.57,-5.16,4.57,-4.58);
+upperTrim(.265,-.265,4.57,-.265);upperTrim(.265,-.265,.265,-4.42);upperTrim(.265,-4.42,4.57,-4.42);
+upperTrim(4.57,-4.42,4.57,-2.54);upperTrim(4.57,-2.54,4.57,-1.56,false);upperTrim(4.57,-1.56,4.57,-.265);
 // Runner lies entirely on the wider left side of the landing, not over the stair opening.
 const hr=document.createElement('canvas');hr.width=128;hr.height=512;const hc=hr.getContext('2d');hc.fillStyle='#b49b77';hc.fillRect(0,0,128,512);for(let i=0;i<4;i++){hc.strokeStyle=['#635849','#d0b998','#857461','#685f53'][i];hc.lineWidth=2;hc.strokeRect(4+i*4,4+i*4,120-i*8,504-i*8);}for(let y=36;y<480;y+=24)for(let x=34;x<100;x+=20){hc.save();hc.translate(x,y);hc.rotate(Math.PI/4);hc.strokeStyle='#75695a';hc.strokeRect(-5,-5,10,10);hc.restore();}const ht=new T.CanvasTexture(hr);ht.colorSpace=T.SRGBColorSpace;box(5.33,up+.014,-4.12,.64,.018,3.8,new T.MeshStandardMaterial({map:ht,roughness:1}));
 // Art placed on solid wall segments, never across doors.
@@ -355,7 +406,8 @@ box(1.0,base+.33,-8.0,.62,.65,.55,0x645b49);box(1.7,base+.19,-8.15,.42,.37,.45,0
 // backyard patio furniture
 let patio=table(6,.13,-11.3,1.45,.85,.75);for(let x of [5.5,6.5]){chair(x,.13,-12.1,0);chair(x,.13,-10.5,Math.PI);}box(9.25,.65,-11.5,.90,.85,.52,black);box(9.25,1.12,-11.5,.96,.18,.58,0x42484a);for(let x of [8.9,9.6])cyl(x,.30,-11.5,.05,.6,black);
 const lights=[];function roomLight(x,y,z,intensity=13){let l=new T.PointLight(0xffe6c6,intensity,7,1.6);l.position.set(x,y,z);scene.add(l);lights.push(l);cyl(x,y+.18,z,.19,.09,cream);}
-for(let y of [2.77,5.77])for(let x of [2.5,9.2])for(let z of [-2.2,-6.6]){if(y===2.77||(x===2.5&&z===-6.6))continue;roomLight(x,y,z,9);}
+for(let y of [2.77,5.77])for(let x of [2.5,9.2])for(let z of [-2.2,-6.6]){if(y===2.77||x===2.5)continue;roomLight(x,y,z,9);}
+const ml=new T.PointLight(0xffd4a0,7,5,1.8);ml.position.set(2.5,5.68,-2.2);scene.add(ml);lights.push(ml);cyl(2.5,5.94,-2.2,.11,.08,0x42362b);cyl(2.5,5.85,-2.2,.035,.12,0x42362b);cyl(2.5,5.76,-2.2,.22,.055,0x42362b);const md=sphere(2.5,5.68,-2.2,.205,0xffe6c4,1,.55,1);md.material=new T.MeshStandardMaterial({color:0xffe6c4,emissive:0xffcc88,emissiveIntensity:.7});
 const studyCeilingLight=new T.PointLight(0xffd4a0,7,5,1.8);studyCeilingLight.position.set(2.5,5.77,-6.6);scene.add(studyCeilingLight);lights.push(studyCeilingLight);cyl(2.5,5.92,-6.6,.23,.13,0x42362b);const sdiff=cyl(2.5,5.846,-6.6,.207,.025,0xffe6c4);sdiff.material=new T.MeshStandardMaterial({color:0xffe6c4,emissive:0xffcc88,emissiveIntensity:.8});
 const diningCeilingLight=new T.PointLight(0xffd4a0,7,5,1.8);diningCeilingLight.position.set(2.5,2.77,-6.6);scene.add(diningCeilingLight);lights.push(diningCeilingLight);cyl(2.5,2.98,-6.6,.23,.13,0x42362b);const ddiff=cyl(2.5,2.906,-6.6,.207,.025,0xffe6c4);ddiff.material=new T.MeshStandardMaterial({color:0xffe6c4,emissive:0xffcc88,emissiveIntensity:.8});
 const kitchenCeilingLight=new T.PointLight(0xffd4a0,7,5,1.8);kitchenCeilingLight.position.set(9.2,2.77,-6.6);scene.add(kitchenCeilingLight);lights.push(kitchenCeilingLight);cyl(9.2,2.98,-6.6,.23,.13,0x42362b);const kdiff=cyl(9.2,2.906,-6.6,.207,.025,0xffe6c4);kdiff.material=new T.MeshStandardMaterial({color:0xffe6c4,emissive:0xffcc88,emissiveIntensity:.8});
@@ -396,7 +448,7 @@ function gridFromGlazing(o){
  }
  // Each rectangular pane consists of two triangles with the same bounding box.
  const unique=[];for(const f of faces){if(!unique.some(q=>q.axis===f.axis&&Math.abs(q.plane-f.plane)<.04&&Math.abs(q.lo-f.lo)<.003&&Math.abs(q.hi-f.hi)<.003&&Math.abs(q.bottom-f.bottom)<.003&&Math.abs(q.top-f.top)<.003))unique.push(f);}
- for(const f of unique){
+ for(const f of unique){masterWindowDress(f);
   const w=f.hi-f.lo,h=f.top-f.bottom;
   if(w<.25||h<.22||h>1.8||w>2.2)continue;
   const c=(f.lo+f.hi)/2,y=(f.bottom+f.top)/2,t=.016,dep=.038;
